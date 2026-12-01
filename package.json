@@ -1,0 +1,11 @@
+{
+  "name": "airbox-node-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@airboxhq/api": "^0.1.0"
+  }
+}
