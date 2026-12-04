@@ -6,6 +6,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@airboxhq/api": "^0.1.0"
+    "@airboxhq/api": "^0.2.0"
   }
 }
